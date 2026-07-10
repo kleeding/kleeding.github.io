@@ -1,0 +1,20 @@
+.section-container.education {
+  /* order: 1; */
+}
+
+.experience-company {
+  margin: 0;
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+
+.experience-title {
+  margin: 0 0 0 0;
+  font-weight: 400;
+}
+
+.experience-dates {
+  margin: 0;
+  font-weight: 300;
+  font-style: italic;
+}

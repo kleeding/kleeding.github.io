@@ -125,6 +125,58 @@
   fill: #fff;
 }
 
+.csharp-skill:hover #csharp-pink1 {
+  fill: #7f3a86;
+}
+
+.csharp-skill:hover #csharp-purple {
+  fill: #662579;
+}
+
+.csharp-skill:hover #csharp-pink2 {
+  fill: #9a5196;
+}
+
+.csharp-skill:hover #csharp-white {
+  fill: #fff;
+}
+
+.vue-skill:hover #vue-green {
+  fill: #41b883;
+}
+
+.vue-skill:hover #vue-grey {
+  fill: #34495e;
+}
+
+.php-skill:hover #php-violet {
+  fill: #8892bf;
+}
+
+.php-skill:hover #php-white {
+  fill: #fff;
+}
+
+.azure-skill:hover #azure-blue1 {
+  fill: #0078d4;
+}
+
+.azure-skill:hover #azure-gradient1 {
+  fill: url(#e399c19f-b68f-429d-b176-18c2117ff73c);
+}
+
+.azure-skill:hover #azure-gradient2 {
+  fill: url(#ac2a6fc2-ca48-4327-9a3c-d4dcc3256e15);
+}
+
+.azure-skill:hover #azure-gradient3 {
+  fill: url(#a7fee970-a784-4bb1-af8d-63d18e5f7db9);
+}
+
+.azure-skill:hover #azure-blue5 {
+  fill: #0078d4;
+}
+
 @media (max-width: 865px) {
   .section-container.skills {
     min-width: calc(500px + 3.2rem);
