@@ -33,7 +33,7 @@ function Skills() {
                 <h1 className='section-icon'>👨‍💻&nbsp;</h1>
                 <h1 className='section-title skills'>Languages + Frameworks + Tools</h1>
             </span>
-            <h3>Professional Experience</h3>
+            <h3 className='skills-subtitle'>Professional Experience</h3>
             <span className='skills-container'>
                 <Skill cn={'csharp-skill'} name={"C#"} svg={csharp} />
                 <Skill cn={'php-skill'} name={"PHP"} svg={php} />

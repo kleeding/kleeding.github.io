@@ -8,6 +8,10 @@
   align-self: center;
 }
 
+.skills-subtitle {
+  margin: 0;
+}
+
 .skills-container {
   margin: 0.5em 0;
   display: flex;
@@ -192,5 +196,9 @@
 @media (max-width: 615px) {
   .section-container.skills {
     min-width: 80vw;
+  }
+
+  .skills-container {
+    gap: 0.5em;
   }
 }
