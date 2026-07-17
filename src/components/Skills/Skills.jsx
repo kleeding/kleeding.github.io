@@ -5,17 +5,17 @@ import {php} from '../Icons/Icon.jsx'
 import {vue} from '../Icons/Icon.jsx'
 import {git} from '../Icons/Icon.jsx'
 import {azure} from '../Icons/Icon.jsx'
+import {sqlserver} from '../Icons/Icon.jsx'
+// import {html} from '../Icons/Icon.jsx'
+// import {css} from '../Icons/Icon.jsx'
+// import {js} from '../Icons/Icon.jsx'
 import {python} from '../Icons/Icon.jsx'
-import {html} from '../Icons/Icon.jsx'
-import {css} from '../Icons/Icon.jsx'
-import {js} from '../Icons/Icon.jsx'
 import {react} from '../Icons/Icon.jsx'
 import {java} from '../Icons/Icon.jsx'
 import {fastapi} from '../Icons/Icon.jsx'
 import {postgres} from '../Icons/Icon.jsx'
 import {sqlite} from '../Icons/Icon.jsx'
 import './Skills.css'
-import PropTypes from 'prop-types';
 
 function Skill(props) {
     return (
@@ -38,11 +38,12 @@ function Skills() {
                 <Skill cn={'csharp-skill'} name={"C#"} svg={csharp} />
                 <Skill cn={'php-skill'} name={"PHP"} svg={php} />
                 <Skill cn={'vue-skill'} name={"Vue.js"} svg={vue} />
+                <Skill cn={'git-skill'} name={"Git"} svg={git} />
+                <Skill cn={'azure-skill'} name={"Azure"} svg={azure} />
+                <Skill cn={'sqlserver-skill'} name={"SQL Server"} svg={sqlserver} />
                 {/* <Skill cn={'html-skill'} name={"HTML"} svg={html} /> */}
                 {/* <Skill cn={'css-skill'} name={"CSS"} svg={css} /> */}
                 {/* <Skill cn={'js-skill'} name={"JS"} svg={js} /> */}
-                <Skill cn={'git-skill'} name={"Git"} svg={git} />
-                <Skill cn={'azure-skill'} name={"Azure"} svg={azure} />
             </span>
             <h3>Academic and Hobby Experience</h3>
             <span className='skills-container'>
@@ -58,9 +59,3 @@ function Skills() {
 }
 
 export default Skills
-
-Skill.propTypes = {
-  cn: PropTypes.string,
-  name: PropTypes.string,
-  svg: PropTypes.svg
-};

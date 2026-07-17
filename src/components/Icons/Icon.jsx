@@ -120,7 +120,7 @@ export const csharp = (
         <path className='section-icon' id='csharp-purple' fill="#662579" d="M17.0395 29.7433L26.9611 23.8047C27.2469 23.6336 27.5067 23.3382 27.695 23L16.0003 16L4.30566 23C4.49398 23.3382 4.75382 23.6337 5.03955 23.8047L14.9611 29.7433C15.5326 30.0855 16.468 30.0855 17.0395 29.7433Z"/>
         <path className='section-icon' id='csharp-pink2' d="M27.6947 8.99996C27.5064 8.6617 27.2465 8.36629 26.9608 8.19521L17.0392 2.25662C16.4677 1.91446 15.5323 1.91446 14.9608 2.25662L5.03922 8.19521C4.46761 8.53729 4 9.37709 4 10.0613V21.9386C4 22.2807 4.11694 22.6618 4.30533 23L16 16L27.6947 8.99996Z"/>
         <path className='section-icon' id='csharp-white' d="M16.0385 24C11.6061 24 8 20.4112 8 16C8 11.5888 11.6061 8 16.0385 8C18.8458 8 21.4674 9.47569 22.919 11.8618L19.4765 13.9265C18.7492 12.736 17.4399 12 16.0385 12C13.8222 12 12.0193 13.7944 12.0193 16C12.0193 18.2056 13.8222 20 16.0385 20C17.4362 20 18.7421 19.2681 19.4707 18.0832L22.9205 20.1359C21.4692 22.5234 18.8467 24 16.0385 24Z"/>
-        <path className='section-icon' id='csharp-white' fill-rule="evenodd" clip-rule="evenodd" d="M25.0001 13V13.9974H22.9999V13H22.0001V13.9974H21V15H22.0001V16.9948H21V18H22.0001V19H22.9999L23 18H25.0001V19H25.9999V18H27V17H25.9999V15H27V13.9974H25.9999V13H25.0001ZM25.0001 17V15H22.9999V16.9948L25.0001 17Z"/>
+        <path className='section-icon' id='csharp-white' fillRule="evenodd" clipRule="evenodd" d="M25.0001 13V13.9974H22.9999V13H22.0001V13.9974H21V15H22.0001V16.9948H21V18H22.0001V19H22.9999L23 18H25.0001V19H25.9999V18H27V17H25.9999V15H27V13.9974H25.9999V13H25.0001ZM25.0001 17V15H22.9999V16.9948L25.0001 17Z"/>
     </svg>
 )
 
@@ -128,8 +128,8 @@ export const php = (
     <svg className='icon-skills' viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
         <circle className='section-icon' id='php-violet' cx="16" cy="16" r="14" fill="#8892BF"/>
         <path className='section-icon' id='php-white' d="M14.4392 10H16.1192L15.6444 12.5242H17.154C17.9819 12.5419 18.5986 12.7269 19.0045 13.0793C19.4184 13.4316 19.5402 14.1014 19.3698 15.0881L18.5541 19.4889H16.8497L17.6288 15.2863C17.7099 14.8457 17.6856 14.533 17.5558 14.348C17.426 14.163 17.146 14.0705 16.7158 14.0705L15.3644 14.0573L14.3661 19.4889H12.6861L14.4392 10Z"/>
-        <path className='section-icon' id='php-white' fill-rule="evenodd" clip-rule="evenodd" d="M6.74092 12.5243H10.0036C10.9612 12.533 11.6552 12.8327 12.0854 13.4229C12.5156 14.0132 12.6576 14.8193 12.5115 15.8414C12.4548 16.3085 12.3289 16.7665 12.1341 17.2159C11.9474 17.6652 11.6878 18.0704 11.355 18.4317C10.9491 18.8898 10.5149 19.1805 10.0523 19.304C9.58969 19.4274 9.11076 19.489 8.61575 19.489H7.15484L6.69222 22H5L6.74092 12.5243ZM7.43485 17.9956L8.16287 14.0441H8.40879C8.49815 14.0441 8.5914 14.0396 8.6888 14.0309C9.33817 14.0221 9.87774 14.0882 10.308 14.2291C10.7462 14.37 10.8923 14.9031 10.7462 15.8282C10.5678 16.9296 10.2186 17.5727 9.69926 17.7577C9.1799 17.934 8.53053 18.0176 7.75138 18.0088H7.58094C7.53224 18.0088 7.48355 18.0043 7.43485 17.9956Z"/>
-        <path className='section-icon' id='php-white' fill-rule="evenodd" clip-rule="evenodd" d="M24.4365 12.5243H21.1738L19.4329 22H21.1251L21.5878 19.489H23.0487C23.5437 19.489 24.0226 19.4274 24.4852 19.304C24.9479 19.1805 25.382 18.8898 25.7879 18.4317C26.1207 18.0704 26.3803 17.6652 26.567 17.2159C26.7618 16.7665 26.8877 16.3085 26.9444 15.8414C27.0905 14.8193 26.9486 14.0132 26.5183 13.4229C26.0881 12.8327 25.3942 12.533 24.4365 12.5243ZM22.5958 14.0441L21.8678 17.9956C21.9165 18.0043 21.9652 18.0088 22.0139 18.0088H22.1843C22.9635 18.0176 23.6128 17.934 24.1322 17.7577C24.6515 17.5727 25.0007 16.9296 25.1792 15.8282C25.3253 14.9031 25.1792 14.37 24.7409 14.2291C24.3107 14.0882 23.7711 14.0221 23.1217 14.0309C23.0243 14.0396 22.9311 14.0441 22.8417 14.0441H22.5958Z"/>
+        <path className='section-icon' id='php-white' fillRule="evenodd" clipRule="evenodd" d="M6.74092 12.5243H10.0036C10.9612 12.533 11.6552 12.8327 12.0854 13.4229C12.5156 14.0132 12.6576 14.8193 12.5115 15.8414C12.4548 16.3085 12.3289 16.7665 12.1341 17.2159C11.9474 17.6652 11.6878 18.0704 11.355 18.4317C10.9491 18.8898 10.5149 19.1805 10.0523 19.304C9.58969 19.4274 9.11076 19.489 8.61575 19.489H7.15484L6.69222 22H5L6.74092 12.5243ZM7.43485 17.9956L8.16287 14.0441H8.40879C8.49815 14.0441 8.5914 14.0396 8.6888 14.0309C9.33817 14.0221 9.87774 14.0882 10.308 14.2291C10.7462 14.37 10.8923 14.9031 10.7462 15.8282C10.5678 16.9296 10.2186 17.5727 9.69926 17.7577C9.1799 17.934 8.53053 18.0176 7.75138 18.0088H7.58094C7.53224 18.0088 7.48355 18.0043 7.43485 17.9956Z"/>
+        <path className='section-icon' id='php-white' fillRule="evenodd" clipRule="evenodd" d="M24.4365 12.5243H21.1738L19.4329 22H21.1251L21.5878 19.489H23.0487C23.5437 19.489 24.0226 19.4274 24.4852 19.304C24.9479 19.1805 25.382 18.8898 25.7879 18.4317C26.1207 18.0704 26.3803 17.6652 26.567 17.2159C26.7618 16.7665 26.8877 16.3085 26.9444 15.8414C27.0905 14.8193 26.9486 14.0132 26.5183 13.4229C26.0881 12.8327 25.3942 12.533 24.4365 12.5243ZM22.5958 14.0441L21.8678 17.9956C21.9165 18.0043 21.9652 18.0088 22.0139 18.0088H22.1843C22.9635 18.0176 23.6128 17.934 24.1322 17.7577C24.6515 17.5727 25.0007 16.9296 25.1792 15.8282C25.3253 14.9031 25.1792 14.37 24.7409 14.2291C24.3107 14.0882 23.7711 14.0221 23.1217 14.0309C23.0243 14.0396 22.9311 14.0441 22.8417 14.0441H22.5958Z"/>
     </svg>
 )
 
@@ -150,24 +150,68 @@ export const azure = (
     <svg className='icon-skills' viewBox="0 0 96 96" xmlns="http://www.w3.org/2000/svg">
         <defs>
             <linearGradient id="e399c19f-b68f-429d-b176-18c2117ff73c" x1="-1032.172" x2="-1059.213" y1="145.312" y2="65.426" gradientTransform="matrix(1 0 0 -1 1075 158)" gradientUnits="userSpaceOnUse">
-                <stop offset="0" stop-color="#114a8b"/>
-                <stop offset="1" stop-color="#0669bc"/>
+                <stop offset="0" stopColor="#114a8b"/>
+                <stop offset="1" stopColor="#0669bc"/>
             </linearGradient>
             <linearGradient id="ac2a6fc2-ca48-4327-9a3c-d4dcc3256e15" x1="-1023.725" x2="-1029.98" y1="108.083" y2="105.968" gradientTransform="matrix(1 0 0 -1 1075 158)" gradientUnits="userSpaceOnUse">
-                <stop offset="0" stop-opacity=".3"/>
-                <stop offset=".071" stop-opacity=".2"/>
-                <stop offset=".321" stop-opacity=".1"/>
-                <stop offset=".623" stop-opacity=".05"/>
-                <stop offset="1" stop-opacity="0"/>
+                <stop offset="0" stopOpacity=".3"/>
+                <stop offset=".071" stopOpacity=".2"/>
+                <stop offset=".321" stopOpacity=".1"/>
+                <stop offset=".623" stopOpacity=".05"/>
+                <stop offset="1" stopOpacity="0"/>
             </linearGradient>
             <linearGradient id="a7fee970-a784-4bb1-af8d-63d18e5f7db9" x1="-1027.165" x2="-997.482" y1="147.642" y2="68.561" gradientTransform="matrix(1 0 0 -1 1075 158)" gradientUnits="userSpaceOnUse">
-                <stop offset="0" stop-color="#3ccbf4"/>
-                <stop offset="1" stop-color="#2892df"/>
+                <stop offset="0" stopColor="#3ccbf4"/>
+                <stop offset="1" stopColor="#2892df"/>
             </linearGradient>
         </defs>
         <path className='section-icon' id='azure-gradient1' d="M33.338 6.544h26.038l-27.03 80.087a4.152 4.152 0 0 1-3.933 2.824H8.149a4.145 4.145 0 0 1-3.928-5.47L29.404 9.368a4.152 4.152 0 0 1 3.934-2.825z"/>
         <path className='section-icon' id='azure-blue1' d="M71.175 60.261h-41.29a1.911 1.911 0 0 0-1.305 3.309l26.532 24.764a4.171 4.171 0 0 0 2.846 1.121h23.38z"/>
         <path className='section-icon' id='azure-gradient1' d="M33.338 6.544a4.118 4.118 0 0 0-3.943 2.879L4.252 83.917a4.14 4.14 0 0 0 3.908 5.538h20.787a4.443 4.443 0 0 0 3.41-2.9l5.014-14.777 17.91 16.705a4.237 4.237 0 0 0 2.666.972H81.24L71.024 60.261l-29.781.007L59.47 6.544z"/>
         <path className='section-icon' id='azure-gradient3' d="M66.595 9.364a4.145 4.145 0 0 0-3.928-2.82H33.648a4.146 4.146 0 0 1 3.928 2.82l25.184 74.62a4.146 4.146 0 0 1-3.928 5.472h29.02a4.146 4.146 0 0 0 3.927-5.472z"/>
+    </svg>
+)
+
+export const sqlserver = (
+    <svg className='icon-skills' viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+            <linearGradient id="paint0_linear_12691_19362" x1="18.0015" y1="9.59961" x2="7.96916" y2="17.9094" gradientUnits="userSpaceOnUse">
+                <stop stopColor="#0094F0"/>
+                <stop offset="0.243047" stopColor="#0078D4"/>
+                <stop offset="0.584404" stopColor="#2052CB"/>
+                <stop offset="0.830639" stopColor="#312A9A"/>
+            </linearGradient>
+            <radialGradient id="paint1_radial_12691_19362" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(16.8004 14.7743) rotate(143.591) scale(14.9105 26.5076)">
+                <stop stopColor="#3BD5FF"/>
+                <stop offset="1" stopColor="#0078D4"/>
+            </radialGradient>
+            <radialGradient id="paint2_radial_12691_19362" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(19.8004 13.7992) rotate(146.31) scale(12.98 21.898)">
+                <stop stopColor="#DECBFF" stopOpacity="0.9"/>
+                <stop offset="1" stopColor="#DECBFF" stopOpacity="0"/>
+            </radialGradient>
+            <linearGradient id="paint3_linear_12691_19362" x1="16.2004" y1="0.600001" x2="4.83515" y2="12.9745" gradientUnits="userSpaceOnUse">
+                <stop stopColor="#0FAFFF"/>
+                <stop offset="0.162714" stopColor="#0094F0"/>
+                <stop offset="0.563871" stopColor="#2052CB"/>
+                <stop offset="0.764283" stopColor="#312A9A"/>
+            </linearGradient>
+            <radialGradient id="paint4_radial_12691_19362" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(11.8349 6.07409) rotate(137.53) scale(12.3303 19.2059)">
+                <stop stopColor="#3BD5FF"/>
+                <stop offset="1" stopColor="#0078D4"/>
+            </radialGradient>
+            <radialGradient id="paint5_radial_12691_19362" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(13.8004 5.39961) rotate(149.036) scale(10.4957 16.8003)">
+                <stop stopColor="#DECBFF" stopOpacity="0.9"/>
+                <stop offset="1" stopColor="#D1D1FF" stopOpacity="0"/>
+            </radialGradient>
+        </defs>
+        <g >
+            <path className='section-icon' id='sqlServer-paint0' d="M12.0016 16.7997C17.3034 16.7997 21.6016 18.4114 21.6016 20.3997V13.1996C21.6016 11.2114 17.3034 9.59961 12.0016 9.59961H9.60156V16.7997H12.0016Z"/>
+            <path className='section-icon' id='sqlServer-paint1' d="M21.6004 13.1992C21.6004 15.1875 17.3024 16.7992 12.0004 16.7992C8.7669 16.7992 5.90679 16.1997 4.16731 15.2809C3.22539 14.8633 2.40039 15.4961 2.40039 16.3539V20.3992C2.40039 22.3875 6.69846 23.9992 12.0004 23.9992C17.3024 23.9992 21.6004 22.3875 21.6004 20.3992V13.1992Z"/>
+            <path className='section-icon' id='sqlServer-paint2' d="M21.6004 13.1992C21.6004 15.1875 17.3024 16.7992 12.0004 16.7992C8.7669 16.7992 5.90679 16.1997 4.16731 15.2809C3.22539 14.8633 2.40039 15.4961 2.40039 16.3539V20.3992C2.40039 22.3875 6.69846 23.9992 12.0004 23.9992C17.3024 23.9992 21.6004 22.3875 21.6004 20.3992V13.1992Z"/>
+            <path className='section-icon' id='sqlServer-paint3' d="M12.0004 0C17.3023 0 21.6004 1.61177 21.6004 3.6V7.67812C21.6004 8.23593 21.0191 9.21563 19.832 8.71743C18.0923 7.79913 15.2329 7.2 12.0004 7.2C6.69846 7.2 2.40039 8.81177 2.40039 10.8V3.6C2.40039 1.61177 6.69846 0 12.0004 0Z"/>
+            <path className='section-icon' id='sqlServer-paint4' d="M12.0004 7.19961C6.69846 7.19961 2.40039 5.58784 2.40039 3.59961V10.7996C2.40039 12.7878 6.69846 14.3997 12.0004 14.3997H12.6004C13.5945 14.3997 14.4004 13.5937 14.4004 12.5996V8.99961C14.4004 8.0055 13.5945 7.19961 12.6004 7.19961H12.0004Z"/>
+            <path className='section-icon' id='sqlServer-paint5' d="M12.0004 7.19961C6.69846 7.19961 2.40039 5.58784 2.40039 3.59961V10.7996C2.40039 12.7878 6.69846 14.3997 12.0004 14.3997H12.6004C13.5945 14.3997 14.4004 13.5937 14.4004 12.5996V8.99961C14.4004 8.0055 13.5945 7.19961 12.6004 7.19961H12.0004Z"/>
+        </g>
+        
     </svg>
 )
