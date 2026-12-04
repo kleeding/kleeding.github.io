@@ -8,16 +8,16 @@
   transition: scale 1s ease;
 }
 
-.project-icon {
-  margin: auto 0 0 0;
-  transition: scale 1s ease;
-}
-
-.icon-centered:hover,
-.contact-icon-centered:hover,
-.project-icon:hover {
+.icon-centered:hover {
   animation: shake 0.25s infinite;
   scale: 1.3;
+}
+
+@media (hover: hover) and (pointer: fine){
+  .contact-icon-centered:hover {
+    animation: shake 0.25s infinite;
+    scale: 1.3;
+  }
 }
 
 .clickable-icon {

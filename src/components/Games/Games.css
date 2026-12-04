@@ -35,8 +35,10 @@
   gap: 12px;
 }
 
-.game-tile:hover {
-  scale: 1.1;
+@media (hover: hover) and (pointer: fine){
+  .game-tile:hover {
+    scale: 1.1;
+  }
 }
 
 .game-tile-name {

@@ -7,12 +7,9 @@ import Projects from './components/Projects/Projects'
 import Games from './components/Games/Games'
 import './App.css'
 import { useState } from 'react'
-import setTouchend from './javascript/touchend'
 
 function App() {
   const [enableProjects, setEnableProjects] = useState(false);
-
-  setTouchend();
 
   if(enableProjects){
     return (
