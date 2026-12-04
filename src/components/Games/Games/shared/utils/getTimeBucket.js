@@ -1,5 +1,5 @@
 export function getTimeBucket(
-  intervalInSeconds = 60 * 60,
+  intervalInSeconds = 1,
   nowMilliseconds = Date.now(),
 ) {
   if (!Number.isSafeInteger(nowMilliseconds)) {
