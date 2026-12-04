@@ -1,13 +1,15 @@
 nav {
-  margin: 0;
+  margin: auto;
   display: flex;
   justify-content: space-between;
   align-items: center;
+  max-width: 960px;
   height: 80px;
 }
 
 .nav-title {
-  margin: auto 1em;
+  margin-right: auto;
+  margin-left: 24px;
   text-decoration: none;
   font-size: 1.5rem;
   font-weight: 800;
@@ -18,13 +20,22 @@ nav {
 .nav-title:hover,
 .nav-title:active {
   text-decoration: none;
-  color: rgba(255, 255, 255, 0.87);
-}
+  color: rgba(255, 255, 255, 0.452);
+}  
+
+.game-icon {
+    position: relative;
+    width: 36px;
+    height: 100%;
+    overflow: hidden;
+    background-color: rgba(0, 255, 255, 0.151);
+  }
 
 @supports not (-webkit-touch-callout: none) {
   .theme-icons {
+    margin-right: 32px;
     position: relative;
-    margin: auto 2em;
+    /* margin: auto 2em; */
     width: 36px;
     height: 100%;
     overflow: hidden;

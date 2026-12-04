@@ -1,9 +1,10 @@
 import Icon from '../Icons/Icon'
-import {linkedin} from '../Icons/Icon'
-import {email} from '../Icons/Icon'
+import {linkedin , email, folder, back} from '../Icons/Icon'
 import './Intro.css'
 
-function Intro() {
+function Intro(props) {
+    const projectIcon = props.enableProjects ? back : folder;
+
     return (
         <section className="intro-container">
             <span className='intro-content'>
@@ -17,6 +18,9 @@ function Intro() {
             <span className='contact-info'>
                 <Icon stylename={"contact-icon-centered"} link={"https://www.linkedin.com/in/kentleeding/"} svg={linkedin} />
                 <Icon stylename={"contact-icon-centered"} link={"mailto:kent@leeding.dev"} svg={email} />
+                <div className='contact-icon-centered' onClick={() => props.setEnableProjects(!props.enableProjects)}>
+                    <Icon stylename={"contact-icon-centered clickable-icon"} svg={projectIcon}/>
+                </div>
             </span>
         </section>
     )

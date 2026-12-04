@@ -27,7 +27,7 @@ function Experience() {
             <span className='section-content'>
             {experienceElement}
             </span>
-        </section>       
+        </section>
     )
 }
 

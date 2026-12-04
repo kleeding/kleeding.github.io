@@ -11,7 +11,7 @@ window.addEventListener("resize", function(event) {
   document.documentElement.style.setProperty('--vwh-scale', `${vscale}`);
 });
 
-createRoot(document.getElementById('root')).render(
+createRoot(document.getElementById('app')).render(
   <StrictMode>
     <App />
   </StrictMode>,

@@ -1,0 +1,329 @@
+.sudokuContainer {
+    width: auto;
+    max-width: 400px;
+    margin: 0 auto;
+    padding: 24px 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+/* -------------------------
+   Sudoku board
+------------------------- */
+
+.board {
+    display: grid;
+    /* NEED TO MAKE SURE THIS IS CHANGABLE BY CONFIG */
+    grid-template-columns: repeat(var(--grid-size, 9), minmax(0, 1fr));
+
+    width: min(100%, 540px);
+    aspect-ratio: 1;
+
+    border: 2px solid #374151;
+    /* background: rgb(240, 248, 255, 0.507); */
+}
+
+.cell {
+    position: relative;
+
+    min-width: 0;
+    padding: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    aspect-ratio: 1;
+
+    border: 0;
+    border-right: 1px solid #d1d5db;
+    border-bottom: 1px solid #d1d5db;
+
+    background: rgb(255,255,255,0.5);
+    color: #2563eb;
+
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.cell:focus-visible {
+    outline: 2px solid #2563eb;
+    outline-offset: -3px;
+    z-index: 1;
+}
+
+/* Original puzzle numbers. */
+.givenCell {
+    color: #37311f;
+    font-weight: 700;
+}
+
+/* Selected row, column and box. */
+.highlightedCell {
+    background: rgb(255,255,255,0.66);
+}
+
+/* Cells containing the same number as selected. */
+.sameNumberCell {
+    background: #dbeafe;
+}
+
+/* Currently selected cell. */
+.selectedCell {
+    background: #93c5fd;
+}
+
+/* Conflicting numbers. */
+.conflictCell {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+.conflictCell.selectedCell {
+    background: #fca5a5;
+}
+
+/* Stronger divisions between 3x3 boxes. */
+.boxRight {
+    border-right: 2px solid #383838;
+}
+
+.boxBottom {
+    border-bottom: 2px solid #383838;
+}
+
+.cellValue {
+    font-size: clamp(14px, 2.5vw, 17px);
+    line-height: 1;
+}
+
+/* Pencil notes. */
+.notesGrid {
+    width: 100%;
+    height: 100%;
+
+    display: grid;
+    grid-template-rows: repeat(var(--row-size, 3), 1fr);
+    grid-template-columns: repeat(var(--col-size, 3), 1fr);
+
+    align-items: center;
+    justify-items: center;
+
+    /* padding: 2px; */
+}
+
+.note {
+    font-size: clamp(7px, 1.5vw, 11px);
+    line-height: 1;
+    color: #64748b;
+}
+
+/* -------------------------
+   Game controls
+------------------------- */
+
+.gameControls {
+    width: min(100%, 540px);
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.gameToolbar {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+}
+
+.toolbarButton,
+.numberButton,
+.primaryButton {
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+
+    background: #ffffff;
+    color: #1f2937;
+
+    font-family: inherit;
+    font-size: 15px;
+
+    cursor: pointer;
+    transition: background 0.15s ease;
+}
+
+.toolbarButton {
+    padding: 12px 8px;
+}
+
+.toolbarButton:hover:not(:disabled),
+.numberButton:hover:not(:disabled) {
+    background: #eff6ff;
+}
+
+.toolbarButton:disabled,
+.numberButton:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+.activeToolbarButton {
+    background: #dbeafe;
+    border-color: #2563eb;
+    color: #1d4ed8;
+}
+
+.numberPad {
+    display: grid;
+    grid-template-columns: repeat(var(--grid-size, 9), minmax(0, 1fr));
+    gap: 6px;
+}
+
+.numberButton {
+    min-width: 0;
+    padding: 10px 2px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+
+    font-size: 20px;
+    color: #2563eb;
+}
+
+.numberCount {
+    font-size: 10px;
+    color: #9ca3af;
+}
+
+.noteModeMessage {
+    margin: -8px 0 0;
+    font-size: 13px;
+    color: #2563eb;
+    text-align: center;
+}
+
+/* -------------------------
+   Loading and errors
+------------------------- */
+
+.loadingContainer,
+.errorContainer {
+    min-height: 350px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 12px;
+    padding: 24px;
+}
+
+.loadingContainer p,
+.errorContainer p {
+    color: #6b7280;
+}
+
+.loadingSpinner {
+    width: 44px;
+    height: 44px;
+
+    border: 4px solid #dbeafe;
+    border-top-color: #2563eb;
+    border-radius: 50%;
+
+    animation: sudokuSpin 0.8s linear infinite;
+}
+
+@keyframes sudokuSpin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.primaryButton {
+    padding: 12px 24px;
+    background: #2563eb;
+    border-color: #2563eb;
+    color: #ffffff;
+}
+
+.primaryButton:hover {
+    background: #1d4ed8;
+}
+
+/* -------------------------
+   Completion dialog
+------------------------- */
+
+.dialogBackdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 20px;
+
+    background: rgb(0 0 0 / 45%);
+}
+
+.completionDialog {
+    width: min(100%, 400px);
+    padding: 32px 24px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+
+    border-radius: 16px;
+    background: #ffffff;
+
+    text-align: center;
+    box-shadow: 0 12px 40px rgb(0 0 0 / 15%);
+}
+
+.completionDialog h2 {
+    margin: 0;
+    color: #15803d;
+}
+
+.completionDialog p {
+    margin: 0;
+    color: #6b7280;
+    line-height: 1.5;
+}
+
+/* -------------------------
+   Mobile layout
+------------------------- */
+
+@media (max-width: 480px) {
+    .sudokuContainer {
+        padding: 16px 8px;
+        gap: 14px;
+    }
+
+    .sudokuHeader h1 {
+        font-size: 1.6rem;
+    }
+
+    .numberPad {
+        gap: 3px;
+    }
+
+    .numberButton {
+        padding: 9px 1px;
+        font-size: 17px;
+    }
+
+    .toolbarButton {
+        padding: 10px 4px;
+        font-size: 13px;
+    }
+}

@@ -210,9 +210,10 @@
   fill: url(#paint5_radial_12691_19362);
 }
 
-@media (max-width: 865px) {
+@media (max-width: 870px) {
   .section-container.skills {
     min-width: calc(500px + 3.2rem);
+    /* min-width: 600px; */
   }
 }
 

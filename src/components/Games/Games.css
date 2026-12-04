@@ -1,0 +1,115 @@
+.section-container.games-selection {
+    width: 200px;
+    margin-bottom: auto;
+}
+
+.section-container.game {
+  width: 550px;
+  min-height: 330px
+}
+
+.games-container {
+  margin: 0.5em 0;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1em;
+}
+
+.game-container-empty {
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.game-tile {
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 66px;
+  transition: scale 0.4s ease-in-out;
+  z-index: 10;
+  gap: 12px;
+}
+
+.game-tile:hover {
+  scale: 1.1;
+}
+
+.game-tile-name {
+  margin: auto;
+  font-size: 0.8rem;
+  font-weight: 400;
+  color: #888888;
+  text-align: center;
+}
+
+.game-tile-icon-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 66px;
+  height: 66px;
+  font-size: 50px;
+}
+
+.small-sudoku-icon-container {
+  display: grid;
+  grid-template-columns: auto auto;
+  width: 66px;
+  height: 66px;
+  font-size: 0.8rem;
+  border: 3px solid rgb(68, 68, 68);
+}
+
+.sudoku-icon-container {
+  display: grid;
+  grid-template-columns: auto auto auto;
+  width: 66px;
+  height: 66px;
+  font-size: 0.8rem;
+  border: 3px solid rgb(68, 68, 68);
+}
+
+.big-sudoku-icon-container {
+  display: grid;
+  grid-template-columns: auto auto auto auto;
+  width: 66px;
+  height: 66px;
+  font-size: 0.8rem;
+  border: 3px solid rgb(68, 68, 68);
+}
+
+.sudoku-icon-cell {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(240, 248, 255, 0.507);
+  color:rgb(68, 68, 68);
+  --border: 1px solid rgb(68, 68, 68);
+}
+
+@media (max-width: 870px) {
+  .section-container.game {
+    width: calc(500px + 3.2rem);
+  }
+}
+
+@media (max-width: 768px) {
+  .section-container.game {
+    width: calc(500px + 3.2rem);
+  }
+}
+
+@media (max-width: 620px) {
+  .section-container.games-selection {
+    width: 80vw;
+  }
+
+  .section-container.game {
+    width: 80vw;
+  }
+}
